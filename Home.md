@@ -15,4 +15,4 @@
 ### Create Viewer - DONE <br>
 
 ## SQL Development
-### Database scripting - UNDER DEVELOPMENT
+### Database scripting - DONE
