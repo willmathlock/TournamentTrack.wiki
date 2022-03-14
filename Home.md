@@ -1,3 +1,3 @@
-Welcome to the TournamentTrack wiki!
-All forms and library have been created already.
-Next step is creating our database.
+# Welcome to the TournamentTrack wiki!<br>
+## All forms and library have been created already.<br>
+## Next step is creating our database.
